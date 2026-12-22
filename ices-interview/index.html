@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0d2b25">
+<title>i-CES Extended Member Interview Prep — Jagdish Sah</title>
+<meta name="description" content="Revision notes and likely interview answers for Jagdish Sah's i-CES Extended Member interview (10th Executive Committee).">
+<style>
+  :root{
+    --ink:#14231f;
+    --muted:#5b6c66;
+    --paper:#f3f7f4;
+    --card:#ffffff;
+    --line:#d9e4de;
+    --green:#1f7a5c;
+    --green-dark:#0e4a3a;
+    --green-soft:#e7f4ee;
+    --amber:#b45309;
+    --amber-soft:#fff7e6;
+    --red:#b42318;
+    --red-soft:#fff1f0;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(13,43,37,.07);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--green-dark)}
+  .hero{
+    background:
+      radial-gradient(900px 300px at 85% -20%,rgba(64,190,140,.28),transparent 65%),
+      linear-gradient(145deg,#0a1f1a 0%,#0e3a30 55%,#155a47 100%);
+    color:#f2fbf7;padding:26px 18px 30px;
+  }
+  .hero-inner{max-width:900px;margin:0 auto}
+  .topline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:22px}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#b9f0d8;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 12px;border-radius:999px}
+  .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#62e2ad;box-shadow:0 0 10px #62e2ad}
+  .navlinks{display:flex;flex-wrap:wrap;gap:8px}
+  .navlinks a,.printbtn{
+    appearance:none;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+    color:#f2fbf7;text-decoration:none;font:inherit;font-size:13px;font-weight:600;
+    padding:7px 12px;border-radius:10px;cursor:pointer;line-height:1.3;
+  }
+  .navlinks a:active,.printbtn:active{transform:translateY(1px)}
+  h1{font-size:clamp(1.65rem,5.4vw,2.5rem);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
+  .hero p.sub{margin:0 0 18px;color:#c7e6da;max-width:65ch;font-size:.98rem}
+  .meta{display:flex;flex-wrap:wrap;gap:8px}
+  .meta span{font-size:12.5px;color:#e6f8f0;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:9px;padding:5px 10px}
+  .meta strong{color:#fff}
+  main{max-width:900px;margin:0 auto;padding:20px 16px 56px}
+  .pitch{
+    background:linear-gradient(135deg,#e9f8f1,#f8fdfb);
+    border:1px solid #bfe3d2;border-left:6px solid var(--green);
+    border-radius:var(--radius);padding:16px 18px;margin-top:18px;
+    box-shadow:var(--shadow);
+  }
+  .pitch .label{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--green-dark);margin-bottom:4px}
+  .pitch p{margin:0;font-size:1.04rem;font-weight:600;color:#123c31}
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px}
+  .toc a{
+    text-decoration:none;color:var(--green-dark);background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:7px 12px;font-size:13px;font-weight:650;
+  }
+  section{scroll-margin-top:14px;margin:26px 0}
+  h2{font-size:1.22rem;line-height:1.3;margin:0 0 10px;letter-spacing:-.01em;color:#0d2b25}
+  h3{font-size:1rem;margin:0 0 6px;color:#103a2f}
+  p{margin:0 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 14px;margin:10px 0;box-shadow:var(--shadow)}
+  .card p:last-child,.card ul:last-child{margin-bottom:0}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+  table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px}
+  th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+  th{background:#eef7f2;color:#123c31;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase}
+  tr:last-child td{border-bottom:0}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0;margin:9px 0;box-shadow:0 4px 16px rgba(13,43,37,.04);overflow:hidden}
+  summary{
+    cursor:pointer;list-style:none;padding:13px 44px 13px 14px;font-weight:700;line-height:1.45;
+    position:relative;color:#123c31;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);
+    width:24px;height:24px;border-radius:8px;display:grid;place-items:center;
+    background:var(--green-soft);color:var(--green-dark);font-size:18px;font-weight:700;line-height:1;
+  }
+  details[open] summary::after{content:"−"}
+  details[open] summary{border-bottom:1px solid var(--line);background:#fbfdfc}
+  .answer{padding:12px 14px 14px}
+  .answer p:last-child{margin-bottom:0}
+  .say{
+    margin:10px 0 0;padding:12px 14px;border-left:4px solid var(--green);
+    background:var(--green-soft);border-radius:0 10px 10px 0;color:#143a2f;font-weight:500;
+  }
+  .say::before{content:"Say: ";font-weight:800;color:var(--green-dark)}
+  .note{font-size:14px;color:var(--muted)}
+  .warn{background:var(--amber-soft);border:1px solid #f2d39b;border-radius:12px;padding:11px 13px;margin:10px 0 0;font-size:14.5px}
+  .warn strong{color:#8a4307}
+  .danger{background:var(--red-soft);border:1px solid #f3c1bc;border-radius:12px;padding:11px 13px;margin:10px 0 0;font-size:14.5px}
+  .danger strong{color:var(--red)}
+  ul,ol{margin:6px 0 10px;padding-left:20px}
+  li{margin:4px 0}
+  .dont{list-style:none;padding:0}
+  .dont li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;box-shadow:0 4px 14px rgba(13,43,37,.04)}
+  .dont .bad{display:block;color:var(--red);font-weight:650}
+  .dont .good{display:block;color:var(--green-dark);margin-top:3px}
+  .dont .bad::before{content:"✗  ";font-weight:800}
+  .dont .good::before{content:"✓  ";font-weight:800}
+  .checklist{list-style:none;padding:0}
+  .checklist li{position:relative;padding-left:28px;margin:8px 0}
+  .checklist li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border:2px solid #7aa997;border-radius:5px;background:#fff}
+  .cheat{background:#0e332a;color:#eaf8f2;border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+  .cheat h2{color:#fff;margin-bottom:8px}
+  .cheat ol{padding-left:22px;margin:0 0 12px}
+  .cheat li{margin:8px 0}
+  .cheat strong{color:#9ff0cc}
+  .cheat .closing{border-top:1px solid rgba(255,255,255,.16);padding-top:10px;margin:0;color:#c9e9dc;font-size:14.5px}
+  footer{max-width:900px;margin:0 auto;padding:0 16px 34px;color:var(--muted);font-size:13px;text-align:center}
+  .backtop{
+    position:fixed;right:14px;bottom:14px;width:42px;height:42px;border-radius:50%;
+    display:grid;place-items:center;text-decoration:none;font-size:19px;font-weight:800;
+    background:#0e4a3a;color:#fff;box-shadow:0 8px 22px rgba(0,0,0,.22);z-index:5;
+  }
+  @media (max-width:520px){
+    .hero{padding:20px 14px 24px}
+    main{padding:16px 12px 48px}
+    .card{padding:14px 13px 12px;border-radius:16px}
+    .pitch{padding:14px}
+    .answer{padding:11px 12px 13px}
+    summary{padding:12px 42px 12px 12px}
+    .navlinks{width:100%}
+    .navlinks a,.printbtn{font-size:12.5px;padding:7px 10px}
+  }
+  @media print{
+    body{background:#fff;font-size:11.5pt}
+    .hero{background:#fff;color:#000;padding:0 0 8px;border-bottom:2px solid #000}
+    .hero p.sub,.meta span{color:#000;background:none;border-color:#999}
+    .meta strong{color:#000}
+    .navlinks,.toc,.backtop,.printbtn{display:none!important}
+    main{max-width:none;padding:10px 0}
+    .card,details,.table-wrap,.pitch,.cheat{box-shadow:none;break-inside:avoid}
+    .cheat{background:#fff;color:#000;border:1px solid #999}
+    .cheat h2,.cheat strong{color:#000}
+    .cheat .closing{color:#000}
+    details{break-inside:auto}
+    details summary{background:none!important}
+    summary::after{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="topline">
+      <span class="badge">i-CES · 10th Executive Committee</span>
+      <nav class="navlinks" aria-label="Page links">
+        <a href="../">← Presentation</a>
+        <a href="README.md">README.md</a>
+        <button class="printbtn" type="button" id="printBtn">Print / Save PDF</button>
+      </nav>
+    </div>
+    <h1>i-CES Extended Member Interview Prep</h1>
+    <p class="sub">Revision notes and likely answers for the friendly interview. Read once, then speak naturally.</p>
+    <div class="meta">
+      <span><strong>Jagdish Sah</strong></span>
+      <span>082BCT</span>
+      <span>IOE Pashchimanchal Campus (WRC)</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="pitch">
+    <div class="label">One-line pitch</div>
+    <p>“I'm a second-year BCT student with web-development basics, a genuine interest in data and NEPSE, and I'm ready to be reliable on the behind-the-scenes work that makes events happen.”</p>
+  </div>
+
+  <nav class="toc" aria-label="Jump to section">
+    <a href="#checking">What they check</a>
+    <a href="#intro">Intro</a>
+    <a href="#core">Core Q&amp;A</a>
+    <a href="#technical">Technical</a>
+    <a href="#scenarios">Scenarios</a>
+    <a href="#ask">Ask them</a>
+    <a href="#avoid">Avoid</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#cheat">Cheat sheet</a>
+  </nav>
+
+  <section id="checking">
+    <h2>0. What they are actually checking</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>They want to see</th><th>How you show it</th></tr></thead>
+        <tbody>
+          <tr><td>Genuine interest in i-CES</td><td>Name specific programs: TechParva, VectorHack, HackNight, Linux session, bootcamps</td></tr>
+          <tr><td>A useful skill or clear interest</td><td>Web development + data science / NEPSE</td></tr>
+          <tr><td>Reliability and time</td><td>A realistic weekly commitment, not “24/7”</td></tr>
+          <tr><td>Teamwork and ownership</td><td>You talk about communicating early and finishing tasks</td></tr>
+          <tr><td>Willingness to learn</td><td>Honest about what you don't know + a plan to learn it</td></tr>
+          <tr><td>Not just a certificate hunter</td><td>You ask what work you can do for the team</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="warn"><strong>Remember:</strong> they said, “As long as you remember your name, you're all set.” Relax. Keep answers 30–60 seconds.</div>
+  </section>
+
+  <section id="intro">
+    <h2>1. 60-second introduction</h2>
+    <div class="card">
+      <p class="say">Hi, I'm Jagdish Sah, a second-year BCT student from the 082 batch at IOE Pashchimanchal Campus. I'm mainly interested in web development and data science — especially working with real data, like exploring NEPSE data to understand patterns. I've attended i-CES programs like HackNight and a Linux session, and I liked the practical, student-driven environment. I'm here because I want to move from just attending events to actually helping organise and build things with the team.</p>
+      <div class="warn"><strong>Delivery tip:</strong> smile, speak slowly, don't rush. Stop after this — don't ramble.</div>
+    </div>
+  </section>
+
+  <section id="core">
+    <h2>2. Core questions and answers</h2>
+
+    <details open>
+      <summary>Q1. Why did you apply for extended member?</summary>
+      <div class="answer">
+        <p class="say">I've seen i-CES run things like TechParva, VectorHack, HackNight, and technical sessions. What I like is that it's not only theory — students actually plan and execute events. I'm applying as an extended member because I want to contribute to that execution, not just put a club on my CV. I can help on the tech and web side, and I'm also ready to do the basic work — registration, coordination, setup, documentation — whatever the team needs.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q2. What do you know about i-CES?</summary>
+      <div class="answer">
+        <p class="say">i-CES is the Computer Engineering students' society at IOE Pashchimanchal Campus. It runs workshops, hackathons, competitions, career programs, and events like TechParva and VectorHack. It's student-led, and the aim is to give students practical exposure beyond the classroom.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q3. Which i-CES programs have you attended?</summary>
+      <div class="answer">
+        <p class="say">I've attended HackNight and a Linux session. I don't remember every event name, so I don't want to claim things I didn't attend. From HackNight, I got a sense of how people approach a problem in a short time and learn from each other. From the Linux session, I got more comfortable with the terminal and open-source tools.</p>
+        <div class="danger"><strong>Do not name events you did not attend.</strong> If they ask about others, say: “I've seen your posts about TechParva and VectorHack, but I haven't attended those yet.”</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q4. What is your strength?</summary>
+      <div class="answer">
+        <p class="say">I'd say web development — and I use AI tools as a coding assistant, but I make sure I understand, test, and debug what I build. My stronger interest is data science, especially analysing NEPSE data — cleaning data, looking for patterns, and learning how to present it usefully. I'm not claiming to be an expert yet; these are the areas I'm actively building.</p>
+        <div class="warn"><strong>Why this wording matters:</strong> your form says “Web Dev (Ofc AI Assisted).” In speech, do not lead with AI. Lead with web development; explain AI as a tool.</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q5. You haven't organised events before. Why should we take you?</summary>
+      <div class="answer">
+        <p class="say">That's true — I haven't held an official organising role yet. I wrote that honestly in the form, and I see it as the next step. What I can offer is reliability and willingness to start small. I can handle registration, tech support, content, coordination, or web work, and I'll ask questions early instead of disappearing. I'm ready to take a clear task and follow through.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q6. What can you contribute to i-CES?</summary>
+      <div class="answer">
+        <p class="say">Two things. First, technical work — I can help with web pages, basic tech support for events, and anything around websites or registration. Second, I'm interested in data, so I'd love to help with content or a small session around data science or NEPSE if the team thinks it fits. Otherwise, I'm happy to do operational work during events.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q7. Why should we select you over someone with more experience?</summary>
+      <div class="answer">
+        <p class="say">I can't claim to be the most experienced person here. What I can say is I'm genuinely curious, I learn fast when given a task, and I'll be consistent. I'm a second-year student in the department, I know some web basics, and I want to grow by actually doing the work — not just showing up for the certificate.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q8. How much time can you give?</summary>
+      <div class="answer">
+        <p class="say">I can give around <strong>[X] hours a week</strong> normally, and more during big events like TechParva or VectorHack. I'll be transparent if exams or classes are tight, but I won't commit and then vanish.</p>
+        <div class="warn"><strong>Say a realistic number</strong> — for example 4–6 hours a week, only if that is true for you. Never say “24/7” or “anytime.”</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q9. Are you okay with both technical and operational work?</summary>
+      <div class="answer">
+        <p class="say">Yes. I'm most useful on the web/tech side, but I know events don't run only on code. I'm ready to help with registrations, setup, coordination, documentation, or whatever needs hands. I'd rather be useful where the team needs me than only wait for a coding task.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Q10. What does “a traveler looking for answers” mean?</summary>
+      <div class="answer">
+        <p class="say">It means I'm curious and like exploring things — places, ideas, tech. That curiosity is why I'm interested in web and data. But when I take up a responsibility, I'm serious about showing up and finishing it.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="technical">
+    <h2>3. Technical questions</h2>
+
+    <details>
+      <summary>“Tell us about a project you built.”</summary>
+      <div class="answer">
+        <p>Pick <strong>one real project</strong> from your GitHub/LinkedIn. Fill these four lines before the interview:</p>
+        <ul>
+          <li><strong>Project name:</strong> [your real project]</li>
+          <li><strong>Problem:</strong> [what it does / why you built it]</li>
+          <li><strong>Stack and your role:</strong> [tools + what YOU actually did]</li>
+          <li><strong>Hardest part + next improvement:</strong> [one real difficulty + one next step]</li>
+        </ul>
+        <p class="say">This was <strong>[project]</strong>. The problem was <strong>[what it does]</strong>. I built it using <strong>[stack/tools]</strong>. My main role was <strong>[what you actually did]</strong>. The hardest part was <strong>[real difficulty]</strong>, and if I improved it, I'd <strong>[next step]</strong>.</p>
+        <div class="danger"><strong>Do not invent a project.</strong> If it was small, say it was small. They are not expecting a senior-level portfolio.</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>“You use AI. Can you actually code?”</summary>
+      <div class="answer">
+        <p class="say">AI helps me move faster — for suggestions, debugging, and learning unfamiliar syntax. But I don't blindly copy. I read the code, test it, and change it when it's wrong. I'm still responsible for understanding what I submit.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>“Why NEPSE? What do you want to do with it?”</summary>
+      <div class="answer">
+        <p class="say">My interest is in the data side — cleaning price and volume data, visualising trends, and maybe testing simple models or backtests. I know stock prediction is hard and noisy, so I'm more interested in learning proper analysis than claiming I can predict the market.</p>
+        <div class="warn"><strong>Avoid:</strong> “I want to make money from stocks” or “I can predict the market.” Frame it as a data-science learning problem.</div>
+      </div>
+    </details>
+
+    <details>
+      <summary>“If we ask you to build a simple event page, how would you approach it?”</summary>
+      <div class="answer">
+        <p class="say">First I'd clarify what the page needs — registration form, event details, mobile support. Then I'd build a simple responsive page, connect the form to a Google Sheet or a small backend, test it on mobile, and deploy it. If the scope is bigger than my current skill, I'd say so early and learn what's needed.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>If they ask a basic coding question and you don't know</summary>
+      <div class="answer">
+        <p class="say">I don't know that off the top of my head, but my approach would be to [break it down / check docs / try a small example]. I'd rather be honest than guess.</p>
+        <p class="note">Stay calm. Think aloud. They care more about approach than a perfect answer.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="scenarios">
+    <h2>4. Scenario questions</h2>
+
+    <details>
+      <summary>“A teammate isn't doing their part. What do you do?”</summary>
+      <div class="answer">
+        <p class="say">First I'd talk to them directly and early — maybe they're stuck or misunderstood the task. If I can help, I'll help. If it's still not moving and a deadline is close, I'd inform the coordinator instead of hiding it. I'd rather raise the problem early than let the event suffer.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>“Something goes wrong last minute during an event. What do you do?”</summary>
+      <div class="answer">
+        <p class="say">I'd stay calm, focus on the attendee experience first, and look for a quick workaround. Then I'd inform the coordinator and the team so everyone knows the new plan. After the event, I'd help figure out what caused it so it doesn't happen again.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>“What if an event clashes with your exams or classes?”</summary>
+      <div class="answer">
+        <p class="say">I'd plan ahead and tell the team early instead of disappearing at the last minute. If I know a week is packed, I'd finish my part before and ask someone to cover what I can't do. I wouldn't commit to something I know I can't deliver.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>“What if you're given a task you've never done before?”</summary>
+      <div class="answer">
+        <p class="say">I'd break it down, check documentation or examples, try a small version, and ask for guidance after a reasonable attempt. I'd also keep the person who assigned it updated so they know where I am.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>“What if a senior on the team gives feedback you disagree with?”</summary>
+      <div class="answer">
+        <p class="say">I'd listen fully first and ask questions to understand their reasoning. If I still disagree, I'd explain my point calmly with a reason or example, and then follow whatever the team decides. The goal is the event, not winning the argument.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="ask">
+    <h2>5. Questions to ask them</h2>
+    <div class="card">
+      <p>Pick one or two:</p>
+      <ol>
+        <li>“What kind of tasks do extended members usually take on in their first month?”</li>
+        <li>“Which side needs the most hands right now — web/tech, design, content, or event logistics?”</li>
+        <li>“How do extended members usually coordinate during TechParva and VectorHack?”</li>
+        <li>“Can extended members propose their own workshop or project if they have an idea?”</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="avoid">
+    <h2>6. Things not to say</h2>
+    <ul class="dont">
+      <li><span class="bad">“AI does most of the work for me.”</span><span class="good">“AI speeds me up; I test and understand what I build.”</span></li>
+      <li><span class="bad">“Give me a chance to unlock my potential.”</span><span class="good">“I haven't organised an event yet, so I want to start with concrete tasks and be reliable.”</span></li>
+      <li><span class="bad">“I've attended all your events.”</span><span class="good">Name only the ones you actually attended.</span></li>
+      <li><span class="bad">“I can give unlimited time.”</span><span class="good">Give a realistic number of hours.</span></li>
+      <li><span class="bad">“I only want to learn.”</span><span class="good">“I want to learn, and I can already help with X.”</span></li>
+      <li><span class="bad">“I'm joining for a certificate.”</span><span class="good">“I want to help run events and build things with the team.”</span></li>
+      <li><span class="bad">Naming events you can't explain.</span><span class="good">“HackNight and a Linux session” is enough.</span></li>
+      <li><span class="bad">“I want to predict NEPSE and make money.”</span><span class="good">“I'm interested in data analysis and learning proper methods.”</span></li>
+    </ul>
+  </section>
+
+  <section id="checklist">
+    <h2>7. Interview-day checklist</h2>
+    <div class="card">
+      <ul class="checklist">
+        <li>Know your own form answers and remember your name.</li>
+        <li>Be 5–10 minutes early. Phone on silent.</li>
+        <li>Neat casual clothes — no need for a suit.</li>
+        <li>Carry a notebook and pen if in person.</li>
+        <li>If online: stable internet, charged device, quiet place, camera on.</li>
+        <li>Speak slowly. If you don't understand a question: “Sorry, could you repeat that?”</li>
+        <li>Keep answers short; don't fill silence with nervous talk.</li>
+        <li>Smile, be curious, and ask your question(s) at the end.</li>
+        <li>Ask when/how results will be shared if they don't mention it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cheat">
+    <div class="cheat">
+      <h2>8. Last-minute cheat sheet</h2>
+      <p><strong>Say these five things:</strong></p>
+      <ol>
+        <li><strong>Intro:</strong> “Second-year BCT student, interested in web development and data science/NEPSE.”</li>
+        <li><strong>Why i-CES:</strong> “I want to move from attending events to helping organise and build them.”</li>
+        <li><strong>Strength:</strong> “Web basics + data interest. I use AI as a tool, but I understand and test what I build.”</li>
+        <li><strong>Honest gap:</strong> “No formal organising experience yet — but I'm reliable and ready to start with concrete tasks.”</li>
+        <li><strong>Contribution:</strong> “Web/tech support, registration, coordination, documentation — and maybe a small data/NEPSE session later.”</li>
+      </ol>
+      <p class="closing"><strong>Remember:</strong> They are not looking for perfection. They are looking for a teammate who is interested, honest, and dependable.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Prepared for Jagdish Sah · 082BCT · IOE Pashchimanchal Campus (WRC) · i-CES 10th Executive Committee
+</footer>
+
+<a class="backtop" href="#" aria-label="Back to top">↑</a>
+
+<script>
+  document.getElementById('printBtn').addEventListener('click', function () { window.print(); });
+
+  // Open every Q&A while printing, then restore the previous state.
+  var changed = [];
+  window.addEventListener('beforeprint', function () {
+    changed = [];
+    document.querySelectorAll('details').forEach(function (d) {
+      if (!d.open) { d.open = true; changed.push(d); }
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    changed.forEach(function (d) { d.open = false; });
+    changed = [];
+  });
+</script>
+
+</body>
+</html>
