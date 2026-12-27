@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="moonlight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05070f">
+  <meta name="description" content="moon-term — a terminal for the almost-said. A romantic terminal built from a poem about the moon, the wall, and the door we didn’t lean on.">
+  <title>moon·term — a terminal for the almost-said</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <main class="stage">
+    <section class="terminal" id="terminal" aria-label="moon-term, a romantic terminal">
+      <header class="term-bar">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="term-title">
+          <span class="title-main">moon-term</span><span class="title-sep">—</span><span class="title-path">/dev/heart</span>
+        </div>
+        <div class="bar-actions">
+          <button class="bar-btn" id="soundBtn" type="button" aria-pressed="false" aria-label="toggle ambient sound" title="toggle ambient sound">♪ <span class="btn-label" id="soundLabel">off</span></button>
+          <button class="bar-btn" id="themeBtn" type="button" aria-label="cycle theme" title="cycle theme">◐ <span class="btn-label" id="themeLabel">moonlight</span></button>
+          <button class="bar-btn bar-btn-closer" id="closerBtnTop" type="button" aria-label="come closer" title="come closer">☾ <span class="btn-label">come closer</span></button>
+        </div>
+      </header>
+
+      <div class="screen" id="screen">
+        <div id="output" role="log" aria-live="off"></div>
+
+        <div class="prompt-line" id="promptLine">
+          <span class="prompt-prefix" id="promptPrefix"><span class="p-user">you</span><span class="p-at">@</span><span class="p-host">moon</span><span class="p-dim">:</span><span class="p-path">~</span><span class="sigil">$</span></span>
+          <input id="cmd" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" aria-label="terminal command" placeholder="type help …">
+        </div>
+
+        <div class="chips" id="chips" aria-label="quick commands">
+          <button class="chip" type="button" data-cmd="help">help</button>
+          <button class="chip" type="button" data-cmd="read all">read all</button>
+          <button class="chip" type="button" data-cmd="moon">moon</button>
+          <button class="chip" type="button" data-cmd="sky">sky</button>
+          <button class="chip" type="button" data-cmd="write">write</button>
+          <button class="chip" type="button" data-cmd="letters">letters</button>
+          <button class="chip chip-rose" type="button" data-cmd="come closer">come closer</button>
+        </div>
+      </div>
+
+      <footer class="statusbar">
+        <span class="status-mode" id="statusMode">NORMAL</span>
+        <span class="status-text" id="statusText">a terminal for the almost-said</span>
+        <span class="status-sections" id="statusSections">sections 0/6</span>
+        <span class="status-clock" id="statusClock">--:--</span>
+      </footer>
+    </section>
+
+    <p class="footnote">☾ a terminal for the almost-said <span class="fn-sep">·</span> the moon has a back I had never seen</p>
+  </main>
+
+  <div class="constellation-veil" id="skyVeil" aria-hidden="true" hidden>
+    <canvas id="constellationCanvas"></canvas>
+    <p class="constellation-caption">I stopped filling the dark with guesses.</p>
+  </div>
+
+  <div class="closer-veil" id="closerVeil" aria-hidden="true" tabindex="-1" hidden>
+    <div class="closer-orb" aria-hidden="true"></div>
+    <div class="closer-motes" id="motes" aria-hidden="true"></div>
+    <div class="closer-content">
+      <p class="closer-kicker">come closer</p>
+      <div class="closer-distance"><span id="distanceNum">384,400</span><span class="closer-unit" id="distanceUnit">km between us</span></div>
+      <h2 class="closer-title">If you ever want to be a person instead,</h2>
+      <p class="closer-big">come closer.</p>
+      <p class="closer-note">a light over there is not a promise.<br>a person who walks over is.</p>
+      <button class="closer-back" id="closerBack" type="button">← back to the terminal</button>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">moon-term needs JavaScript to speak. The poem is still here: open app.js, or simply read it in the quiet.</div>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
