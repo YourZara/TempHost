@@ -17,6 +17,7 @@ TempHost is Jagdish's portable public file hub, hosted on GitHub Pages. Keep use
 
 | Resource | Open or download |
 |---|---|
+| **CGV Study Atlas — all eight ENCT 201 units** | [Open complete study book](https://temp.myzara.us.ci/files/CGV-Study-Atlas.html) · [Single HTML source](files/CGV-Study-Atlas.html) — 93 lessons, 56 past-question solution cards, diagrams and exam revision |
 | Computer Graphics & Visualization — Unit 1 | [Online presentation](https://temp.myzara.us.ci/cgv-unit-1/) · [PowerPoint](https://temp.myzara.us.ci/cgv-unit-1/CGV-Unit-1.pptx) · [Study notes](https://temp.myzara.us.ci/cgv-unit-1/study-notes.html) |
 | Midpoint Ellipse Algorithm | [Web presentation](https://temp.myzara.us.ci/Ellipse.html) · [PowerPoint](https://temp.myzara.us.ci/Ellipse.pptx) · [PDF](https://temp.myzara.us.ci/Ellipse.pdf) · [Class speech script and study notes](Ellipse-notes.md) |
 | i-CES interview prep | [Open guide](https://temp.myzara.us.ci/ices-interview/) |
