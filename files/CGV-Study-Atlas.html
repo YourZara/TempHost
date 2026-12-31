@@ -455,6 +455,7 @@
     x = x + dx/steps
     y = y + dy/steps</code></pre>
     <p>The increments retain their signs, so this version handles all directions, horizontal lines, vertical lines and steep slopes. It uses floating-point addition and rounding. Here, ties at half an integer round away from zero; another documented tie convention can produce a legitimate alternative pixel at an exact half-step.</p>
+    <div class="tip"><strong>Negative half-step:</strong> From (−2,−1) to (0,0), the exact midpoint is (−1,−0.5). Half-away-from-zero chooses (−1,−1), while floor(y+0.5) chooses (−1,0). Both are equally near; tie conventions affect only exact ties, not the entire line. In Bresenham, this book takes the diagonal at p=0. State the convention or follow the question. <a href="https://jagdishsah126.github.io/ChatGPT/lab/line-trace.html">Trace both algorithms interactively</a> using these endpoints (optional online practice).</div>
     <div class="worked">
       <h4>Worked example: line from (2,2) to (8,6)</h4>
       <p>Δx=6, Δy=4; steps=6; x<sub>inc</sub>=1; y<sub>inc</sub>=2/3. Plot the rounded coordinate, but use the <em>unrounded</em> value for the next step.</p>
